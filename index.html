@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>菓匠 花暦｜季節を、ひとくち。京都の和菓子・上生菓子</title>
+  <meta name="description" content="菓匠 花暦(はなごよみ)は、四季の移ろいを小さな和菓子に込めてお届けする京都の和菓子店です。季節の上生菓子、どら焼きや栗羊羹などの定番菓子、贈りものの詰め合わせをご用意しています。">
+  <meta name="theme-color" content="#2b2926">
+  <!-- 公開後のURLに差し替え -->
+  <link rel="canonical" href="https://example.com/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="菓匠 花暦">
+  <meta property="og:title" content="菓匠 花暦｜季節を、ひとくち。">
+  <meta property="og:description" content="四季の移ろいを、小さな和菓子に込めて。京都の和菓子店 菓匠 花暦。">
+  <meta property="og:image" content="https://example.com/images/ogp.jpg">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600&family=Cormorant+Garamond:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="images/hero.webp" media="(min-width: 768px)">
+  <link rel="preload" as="image" href="images/hero-sp.webp" media="(max-width: 767px)">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip" href="#main">本文へ移動</a>
+
+<!-- ================= ヘッダー ================= -->
+<header class="header" id="header">
+  <a class="header__logo" href="#top" aria-label="菓匠 花暦 トップへ">
+    <span class="header__logo-ja">花暦</span>
+    <span class="header__logo-en">HANAGOYOMI</span>
+  </a>
+  <nav class="nav" id="nav" aria-label="メインメニュー">
+    <ul class="nav__list">
+      <li><a href="#omoi">花暦の想い</a></li>
+      <li><a href="#season">季節の和菓子</a></li>
+      <li><a href="#standard">定番の和菓子</a></li>
+      <li><a href="#gift">贈りもの</a></li>
+      <li><a href="#craft">職人のこだわり</a></li>
+      <li><a href="#news">お知らせ</a></li>
+      <li><a href="#shop">店舗案内</a></li>
+      <li><a href="#contact">お問い合わせ</a></li>
+    </ul>
+    <a class="nav__shop js-online-shop" href="#">オンラインショップ</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="メニューを開く" aria-expanded="false" aria-controls="nav">
+    <span></span><span></span>
+  </button>
+</header>
+
+<main id="main">
+
+  <!-- ================= ファーストビュー ================= -->
+  <section class="hero" id="top">
+    <picture class="hero__media">
+      <source media="(max-width: 767px)" srcset="images/hero-sp.webp" width="900" height="1500">
+      <img src="images/hero.webp" width="1672" height="941" alt="椿をかたどった練り切り「寒椿」" fetchpriority="high">
+    </picture>
+    <div class="hero__copy">
+      <h1 class="hero__title">
+        <span class="hero__catch">季節を、ひとくち。</span>
+        <span class="hero__name">菓匠&#12288;花暦</span>
+      </h1>
+      <p class="hero__en">HANAGOYOMI</p>
+    </div>
+    <a class="hero__scroll" href="#omoi" aria-label="下へスクロール"><span>Scroll</span></a>
+  </section>
+
+  <!-- ================= 花暦の想い ================= -->
+  <section class="omoi section" id="omoi">
+    <div class="omoi__inner">
+      <div class="omoi__text fade">
+        <p class="label">Philosophy<span>花暦の想い</span></p>
+        <h2 class="omoi__title tate">四季を映す、<br>小さなひと品。</h2>
+        <div class="omoi__body tate-pc">
+          <p>春には桜、夏には涼を。<br>秋には実り、冬には静けさを。</p>
+          <p>移ろう季節の美しさを、<br>ひとつひとつの和菓子に込めて。</p>
+          <p>大切な人と過ごす時間にも、<br>自分をいたわる、ひとりの時間にも。</p>
+          <p>花暦のお菓子が、<br>そっと寄り添えますように。</p>
+        </div>
+      </div>
+      <figure class="omoi__img fade">
+        <img src="images/omoi.webp" width="752" height="941" loading="lazy" alt="抹茶と桜の練り切り">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ================= 季節の和菓子 ================= -->
+  <section class="season section" id="season">
+    <div class="container">
+      <header class="sec-head fade">
+        <p class="label">Seasonal<span>季節の和菓子</span></p>
+        <h2 class="sec-head__title">今、この季節だけの出会い。</h2>
+        <p class="sec-head__lead">ひと月ごとに移ろう季節を写した上生菓子。<br class="sp-none">職人が毎朝ひとつずつ仕上げています。</p>
+      </header>
+      <div class="season-tabs fade" role="tablist" aria-label="季節を選ぶ" id="seasonTabs"></div>
+      <p class="season-note fade" id="seasonNote"></p>
+      <ul class="cards cards--3" id="seasonList"></ul>
+    </div>
+  </section>
+
+  <!-- ================= 定番の和菓子 ================= -->
+  <section class="standard section" id="standard">
+    <div class="container">
+      <header class="sec-head fade">
+        <p class="label">Classic<span>定番の和菓子</span></p>
+        <h2 class="sec-head__title">いつもの暮らしに、<br class="pc-none">ささやかな甘さを。</h2>
+      </header>
+      <ul class="cards cards--4" id="standardList"></ul>
+    </div>
+  </section>
+
+  <!-- ================= 贈りもの ================= -->
+  <section class="gift" id="gift">
+    <figure class="gift__img">
+      <img src="images/gift.webp" width="1600" height="1100" loading="lazy" alt="掛け紙と水引をかけた和菓子の箱">
+    </figure>
+    <div class="gift__text fade">
+      <p class="label">Gift<span>贈りもの</span></p>
+      <h2 class="gift__title">想いを包んで、<br>大切なあの人へ。</h2>
+      <p>ありがとうの気持ちも、<br>おめでとうの気持ちも。</p>
+      <p>言葉にしきれない想いを、<br>季節のお菓子に添えて。</p>
+      <ul class="gift__list">
+        <li>季節の上生菓子 詰め合わせ</li>
+        <li>栗羊羹・どら焼きの化粧箱</li>
+        <li>熨斗・掛け紙・手提げ袋のご用意</li>
+      </ul>
+      <div class="btns">
+        <a class="btn btn--dark js-online-shop" href="#">オンラインショップで選ぶ</a>
+        <a class="btn" href="#contact">ご予約・ご相談</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 職人のこだわり ================= -->
+  <section class="craft section" id="craft">
+    <div class="container">
+      <header class="sec-head sec-head--light fade">
+        <p class="label">Craftsmanship<span>職人のこだわり</span></p>
+        <h2 class="sec-head__title">ひとつの菓子に、<br class="pc-none">ひとつの季節を。</h2>
+      </header>
+      <div class="craft__grid">
+        <figure class="craft__img fade">
+          <img src="images/craft.webp" width="1600" height="1100" loading="lazy" alt="炊き上げた小豆の餡">
+        </figure>
+        <ol class="craft__points">
+          <li class="fade">
+            <span class="craft__num">壱</span>
+            <h3>素材を選ぶ</h3>
+            <p>小豆は北海道十勝産、白餡には白小豆と手亡豆を。季節の果実や葉も、旬の時季にだけ使います。</p>
+          </li>
+          <li class="fade">
+            <span class="craft__num">弐</span>
+            <h3>餡を炊く</h3>
+            <p>早朝から銅鍋でじっくりと。その日の気温と湿度を見ながら、火加減と炊き上がりを見極めます。</p>
+          </li>
+          <li class="fade">
+            <span class="craft__num">参</span>
+            <h3>手で仕上げる</h3>
+            <p>三角べらや布巾を使い、ひとつずつ形をつくります。同じ意匠でも、ひとつとして同じものはありません。</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= お知らせ ================= -->
+  <section class="news section" id="news">
+    <div class="container container--narrow">
+      <header class="sec-head fade">
+        <p class="label">News<span>お知らせ</span></p>
+      </header>
+      <ul class="news__list fade" id="newsList"></ul>
+    </div>
+  </section>
+
+  <!-- ================= Instagram ================= -->
+  <section class="insta section" id="instagram">
+    <div class="container">
+      <header class="sec-head fade">
+        <p class="label">Instagram<span>日々の花暦</span></p>
+        <p class="sec-head__lead">季節のお菓子や、店先の様子をお届けしています。</p>
+      </header>
+      <ul class="insta__grid fade" id="instaGrid"></ul>
+      <div class="btns btns--center fade">
+        <a class="btn btn--insta js-instagram" href="#" target="_blank" rel="noopener"><span class="js-instagram-id">Instagram</span> をフォロー</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 店舗案内 ================= -->
+  <section class="shop section" id="shop">
+    <div class="container">
+      <header class="sec-head fade">
+        <p class="label">Shop<span>店舗案内</span></p>
+      </header>
+      <div class="shop__grid">
+        <figure class="shop__img fade">
+          <img src="images/store.webp" width="1600" height="1100" loading="lazy" alt="花暦の暖簾がかかる店先">
+        </figure>
+        <div class="shop__info fade">
+          <h3 class="shop__name">菓匠 花暦 本店</h3>
+          <dl class="shop__dl" id="shopInfo"></dl>
+        </div>
+      </div>
+      <div class="shop__map fade" id="shopMap"></div>
+    </div>
+  </section>
+
+  <!-- ================= オンラインショップ導線 ================= -->
+  <section class="online">
+    <div class="online__inner fade">
+      <p class="label label--light">Online Shop<span>オンラインショップ</span></p>
+      <h2 class="online__title">遠くの大切な人へも、<br class="pc-none">季節の便りを。</h2>
+      <p>日持ちのする焼き菓子や羊羹、季節の詰め合わせを全国へお届けします。</p>
+      <a class="btn btn--gold js-online-shop" href="#">オンラインショップへ</a>
+    </div>
+  </section>
+
+  <!-- ================= お問い合わせ ================= -->
+  <section class="contact section" id="contact">
+    <div class="container container--narrow">
+      <header class="sec-head fade">
+        <p class="label">Contact<span>お問い合わせ</span></p>
+        <p class="sec-head__lead">ご予約・贈りもののご相談・法人のご注文など、お気軽にお問い合わせください。<br>お電話でも承っております(<span class="js-tel">075-000-0000</span>)。</p>
+      </header>
+      <!-- Netlify Forms:Netlifyに公開すると、送信内容が管理画面の「Forms」に届きます -->
+      <form class="form fade" name="contact" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="contact">
+        <p class="hidden"><label>入力しないでください <input name="bot-field"></label></p>
+        <div class="form__row">
+          <label for="f-type">ご用件<span class="req">必須</span></label>
+          <select id="f-type" name="type" required>
+            <option value="">選択してください</option>
+            <option>ご予約について</option>
+            <option>贈りもの・詰め合わせについて</option>
+            <option>法人・大口のご注文</option>
+            <option>その他</option>
+          </select>
+        </div>
+        <div class="form__row">
+          <label for="f-name">お名前<span class="req">必須</span></label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="form__row">
+          <label for="f-email">メールアドレス<span class="req">必須</span></label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="form__row">
+          <label for="f-tel">お電話番号</label>
+          <input id="f-tel" name="tel" type="tel" autocomplete="tel">
+        </div>
+        <div class="form__row">
+          <label for="f-msg">お問い合わせ内容<span class="req">必須</span></label>
+          <textarea id="f-msg" name="message" rows="6" required></textarea>
+        </div>
+        <div class="btns btns--center">
+          <button class="btn btn--dark" type="submit">送信する</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= フッター ================= -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <p class="footer__logo">菓匠&#12288;花暦</p>
+      <p class="footer__en">HANAGOYOMI</p>
+      <p class="footer__addr" id="footerAddr"></p>
+    </div>
+    <ul class="footer__nav">
+      <li><a href="#season">季節の和菓子</a></li>
+      <li><a href="#standard">定番の和菓子</a></li>
+      <li><a href="#gift">贈りもの</a></li>
+      <li><a href="#shop">店舗案内</a></li>
+      <li><a href="#contact">お問い合わせ</a></li>
+      <li><a class="js-online-shop" href="#">オンラインショップ</a></li>
+      <li><a class="js-instagram" href="#" target="_blank" rel="noopener">Instagram</a></li>
+    </ul>
+  </div>
+  <p class="footer__copy"><small>&copy; <span id="year">2026</span> 菓匠 花暦</small></p>
+</footer>
+
+<!-- ================= 商品詳細モーダル ================= -->
+<dialog class="modal" id="modal" aria-labelledby="modalTitle">
+  <div class="modal__box">
+    <button class="modal__close" id="modalClose" aria-label="閉じる"></button>
+    <figure class="modal__img"><img id="modalImg" src="" alt=""></figure>
+    <div class="modal__body">
+      <p class="modal__type" id="modalType"></p>
+      <h3 class="modal__title" id="modalTitle"></h3>
+      <p class="modal__kana" id="modalKana"></p>
+      <p class="modal__desc" id="modalDesc"></p>
+      <dl class="modal__dl" id="modalDl"></dl>
+      <p class="modal__price" id="modalPrice"></p>
+      <a class="btn btn--dark js-online-shop" href="#">オンラインショップで見る</a>
+    </div>
+  </div>
+</dialog>
+
+<script src="js/site-data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
