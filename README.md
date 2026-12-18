@@ -53,5 +53,5 @@ hanagoyomi/
 3. ビルド設定は空欄のまま「Deploy」
 
 ### 公開後にやること
-- `index.html` の `https://example.com/`(canonical・og:image)、`robots.txt`、`sitemap.xml`、`js/site-data.js` の `siteUrl` を、実際のURLに置き換え
+- `index.html` の `https://hanagoyomi-wagashi.netlify.app/`(すでに置き換え済み)(canonical・og:image)、`robots.txt`、`sitemap.xml`、`js/site-data.js` の `siteUrl` を、実際のURLに置き換え
 - お問い合わせフォームはNetlify Formsで動きます。送信内容はNetlifyの管理画面「Forms」に届きます。メール通知は「Forms → Form notifications」で設定できます。

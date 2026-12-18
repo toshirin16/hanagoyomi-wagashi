@@ -21,7 +21,7 @@ window.SITE_DATA = {
     instagramUrl: "#",
     instagramId: "@hanagoyomi_kyoto",
     onlineShopUrl: "#",
-    siteUrl: "https://example.com/"
+    siteUrl: "https://hanagoyomi-wagashi.netlify.app/"
   },
 
   /* ---------- 季節の和菓子 ----------
