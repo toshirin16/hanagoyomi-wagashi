@@ -304,6 +304,7 @@ body.is-locked { overflow: hidden; }
 .cards { display: grid; gap: clamp(2rem, 4vw, 3.4rem) clamp(1.4rem, 3vw, 2.6rem); }
 .cards--3 { grid-template-columns: repeat(3, 1fr); }
 .cards--4 { grid-template-columns: repeat(4, 1fr); }
+.cards--3:has(> li:only-child) { grid-template-columns: minmax(0, 400px); justify-content: center; }
 .card { display: block; width: 100%; text-align: center; }
 .card__img { position: relative; overflow: hidden; background: var(--kinari-2); }
 .card__img img { width: 100%; aspect-ratio: 1; object-fit: cover; transition: transform 1.6s var(--ease); }

@@ -35,41 +35,23 @@ window.SITE_DATA = {
       items: [
         { name: "初桜", kana: "はつざくら", type: "練り切り", price: 420, image: "images/season-spring-1.webp",
           desc: "ほころびはじめた一輪の桜を、白餡の練り切りでかたどりました。花芯には黄身餡をひとさじ。",
-          detail: { 素材: "白餡、求肥、黄身餡", 日持ち: "当日中", 備考: "毎朝、店内でひとつずつ仕上げています。" } },
-        { name: "うぐいす餅", kana: "うぐいすもち", type: "求肥", price: 380, image: "images/season-spring-2.webp",
-          desc: "やわらかな求肥でこし餡を包み、青大豆のきな粉をまとわせて。春を告げる鳥の姿に見立てています。",
-          detail: { 素材: "求肥、こし餡、青大豆きな粉", 日持ち: "当日中", 備考: "" } },
-        { name: "桜餅", kana: "さくらもち", type: "道明寺", price: 360, image: "images/season-spring-3.webp",
-          desc: "ほんのり色づけた道明寺にこし餡を包み、塩漬けの桜葉で。葉ごと味わう、春の香り。",
-          detail: { 素材: "道明寺粉、こし餡、桜葉", 日持ち: "当日中", 備考: "" } }
+          detail: { 素材: "白餡、求肥、黄身餡", 日持ち: "当日中", 備考: "毎朝、店内でひとつずつ仕上げています。" } }
       ]
     },
     summer: {
       label: "夏", note: "六月 ― 八月",
       items: [
-        { name: "水まんじゅう", kana: "みずまんじゅう", type: "葛", price: 380, image: "images/season-summer-1.webp",
-          desc: "透きとおる葛の中に、なめらかなこし餡をひとつ。よく冷やして、涼をお楽しみください。",
-          detail: { 素材: "本葛、こし餡", 日持ち: "当日中(要冷蔵)", 備考: "" } },
-        { name: "紫陽花", kana: "あじさい", type: "きんとん", price: 420, image: "images/season-summer-2.webp",
-          desc: "雨に濡れる紫陽花を、さいの目の錦玉と淡い紫のきんとんで表しました。",
-          detail: { 素材: "白餡、寒天、こし餡", 日持ち: "当日中", 備考: "" } },
-        { name: "青楓", kana: "あおかえで", type: "錦玉", price: 400, image: "images/season-summer-3.webp",
-          desc: "澄んだ錦玉に、若葉の楓を閉じこめて。光にかざすと、夏の水辺が浮かびます。",
-          detail: { 素材: "寒天、白餡、和三盆", 日持ち: "2日", 備考: "" } }
+        { name: "金魚", kana: "きんぎょ", type: "錦玉", price: 450, image: "images/season-summer-1.webp",
+          desc: "透きとおる錦玉の中に、練り切りの金魚と水草を泳がせました。夏の水面のような、ひんやりとした涼菓です。",
+          detail: { 素材: "寒天、白餡、和三盆", 日持ち: "2日", 備考: "七月・八月のみの販売です。" } }
       ]
     },
     autumn: {
       label: "秋", note: "九月 ― 十一月",
       items: [
-        { name: "栗きんとん", kana: "くりきんとん", type: "茶巾", price: 450, image: "images/season-autumn-1.webp",
-          desc: "蒸した栗を裏ごしし、わずかな砂糖だけで茶巾に絞りました。栗そのものの味わいを。",
-          detail: { 素材: "栗、砂糖", 日持ち: "2日", 備考: "九月中旬からの販売です。" } },
-        { name: "照葉", kana: "てりは", type: "練り切り", price: 420, image: "images/season-autumn-2.webp",
+        { name: "照葉", kana: "てりは", type: "練り切り", price: 420, image: "images/season-autumn-1.webp",
           desc: "陽をうけて色づく紅葉を、ぼかしの練り切りで。ひと葉ごとに色の移ろいが異なります。",
-          detail: { 素材: "白餡、求肥、こし餡", 日持ち: "当日中", 備考: "" } },
-        { name: "菊重ね", kana: "きくがさね", type: "練り切り", price: 450, image: "images/season-autumn-3.webp",
-          desc: "重陽の節句にちなみ、幾重にも花弁を刻んだ菊。三角べらで一枚ずつ筋を入れています。",
-          detail: { 素材: "白餡、求肥、黄身餡", 日持ち: "当日中", 備考: "" } }
+          detail: { 素材: "白餡、求肥、こし餡", 日持ち: "当日中", 備考: "" } }
       ]
     },
     winter: {
@@ -100,18 +82,18 @@ window.SITE_DATA = {
       desc: "つきたての餅に塩気のきいた赤えんどう豆。甘さ控えめのこし餡を包みました。",
       detail: { 素材: "もち米、赤えんどう豆、こし餡", 日持ち: "当日中", 備考: "売り切れ次第終了となります。" } },
     { name: "最中", kana: "もなか", type: "最中", price: 240, image: "images/standard-4.webp",
-      desc: "香ばしい花型の皮に、粒餡をご自身で挟んでいただく手づくり最中。皮のさくさく感をそのままに。",
+      desc: "梅の花をかたどった香ばしい皮に、北海道産小豆の粒餡をぎっしりと詰めました。",
       detail: { 素材: "もち米、小豆、砂糖", 日持ち: "14日", 備考: "" } }
   ],
 
   /* ---------- Instagram欄に並べる画像(6枚) ---------- */
   instagramImages: [
     "images/season-winter-1.webp",
-    "images/standard-2.webp",
-    "images/season-winter-2.webp",
-    "images/standard-1.webp",
-    "images/season-winter-3.webp",
-    "images/omoi.webp"
+    "images/season-spring-1.webp",
+    "images/standard-3.webp",
+    "images/season-summer-1.webp",
+    "images/season-autumn-1.webp",
+    "images/standard-4.webp"
   ],
 
   /* ---------- お知らせ(新しい順) ---------- */
