@@ -29,6 +29,9 @@
 
 <a class="skip" href="#main">本文へ移動</a>
 
+<p class="sample-bar"><strong>制作見本</strong><span class="nb">このサイトは Web 制作の見本です。</span><span class="nb">「菓匠 花暦」は架空の和菓子店です。</span></p>
+<p class="sample-badge" aria-hidden="true"><strong>制作見本</strong><span>架空のお店です</span></p>
+
 <!-- ================= ヘッダー ================= -->
 <header class="header" id="header">
   <a class="header__logo" href="#top" aria-label="菓匠 花暦 トップへ">
@@ -206,6 +209,7 @@
         <div class="shop__info fade">
           <h3 class="shop__name">菓匠 花暦 本店</h3>
           <dl class="shop__dl" id="shopInfo"></dl>
+          <p class="notice"><span class="nb">※制作見本のため、</span><span class="nb">店名・住所・電話番号はすべて架空のものです。</span></p>
         </div>
       </div>
       <div class="shop__map fade" id="shopMap"></div>
@@ -229,10 +233,9 @@
         <p class="label">Contact<span>お問い合わせ</span></p>
         <p class="sec-head__lead">ご予約・贈りもののご相談・法人のご注文など、お気軽にお問い合わせください。<br>お電話でも承っております(<span class="js-tel">075-000-0000</span>)。</p>
       </header>
-      <!-- Netlify Forms:Netlifyに公開すると、送信内容が管理画面の「Forms」に届きます -->
-      <form class="form fade" name="contact" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
-        <input type="hidden" name="form-name" value="contact">
-        <p class="hidden"><label>入力しないでください <input name="bot-field"></label></p>
+      <!-- 制作見本のため送信しません(実案件では data-netlify="true" を付けると Netlify Forms で受け付けられます) -->
+      <form class="form fade" name="contact" id="contactForm" novalidate>
+        <p class="form-note"><span class="nb">※制作見本のため、</span><span class="nb">入力内容はどこにも送信・保存されません。</span></p>
         <div class="form__row">
           <label for="f-type">ご用件<span class="req">必須</span></label>
           <select id="f-type" name="type" required>
@@ -262,6 +265,7 @@
         <div class="btns btns--center">
           <button class="btn btn--dark" type="submit">送信する</button>
         </div>
+        <p class="form-note form-note--done" id="formDone" hidden><span class="nb">※これは見本の画面です。</span><span class="nb">実際には送信されていません。</span></p>
       </form>
     </div>
   </section>
@@ -286,6 +290,7 @@
       <li><a class="js-instagram" href="#" target="_blank" rel="noopener">Instagram</a></li>
     </ul>
   </div>
+  <p class="sample"><strong>制作見本</strong><span class="nb">このサイトは Web 制作の見本です。</span><br><span class="nb">「菓匠 花暦」は架空の和菓子店で、</span><span class="nb">商品・店舗・価格は実在しません。</span></p>
   <p class="footer__copy"><small>&copy; <span id="year">2026</span> 菓匠 花暦</small></p>
 </footer>
 

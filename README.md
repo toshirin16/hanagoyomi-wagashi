@@ -54,4 +54,5 @@ hanagoyomi/
 
 ### 公開後にやること
 - `index.html` の `https://hanagoyomi-wagashi.netlify.app/`(すでに置き換え済み)(canonical・og:image)、`robots.txt`、`sitemap.xml`、`js/site-data.js` の `siteUrl` を、実際のURLに置き換え
-- お問い合わせフォームはNetlify Formsで動きます。送信内容はNetlifyの管理画面「Forms」に届きます。メール通知は「Forms → Form notifications」で設定できます。
+- 制作見本のため、お問い合わせフォームは送信しない設定です。実案件で使うときは、`index.html` の form に `data-netlify="true"` と `method="POST" action="/thanks.html"` を付け、`js/main.js` の送信を止めている部分を外すと、Netlify Formsで受け付けられます。
+- 「制作見本」の表記は `index.html` の `sample-bar`・`sample-badge`・`notice`・`form-note`・`sample` の5か所です。

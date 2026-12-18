@@ -112,7 +112,11 @@
   const header = $("#header");
   const burger = $("#burger");
   const nav = $("#nav");
-  const onScroll = () => header.classList.toggle("is-scrolled", window.scrollY > window.innerHeight * 0.6);
+  const bar = $(".sample-bar");
+  const onScroll = () => {
+    header.classList.toggle("is-scrolled", window.scrollY > window.innerHeight * 0.6);
+    header.style.top = bar ? `${Math.max(0, bar.offsetHeight - window.scrollY)}px` : "";
+  };
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
 
@@ -147,7 +151,19 @@
   renderSeason(current, false);
   observe();
 
-  /* ---------- 構造化データ(SEO) ---------- */
+  /* ---------- お問い合わせ(制作見本のため送信しない) ---------- */
+  const form = $("#contactForm");
+  if (form) form.addEventListener("submit", e => {
+    e.preventDefault();
+    const done = $("#formDone");
+    done.hidden = false;
+    done.scrollIntoView({ behavior: "smooth", block: "center" });
+  });
+
+  /* ---------- 構造化データ(SEO) ----------
+     制作見本のため出力しません。実案件では SHOW_STRUCTURED_DATA を true に。 */
+  const SHOW_STRUCTURED_DATA = false;
+  if (!SHOW_STRUCTURED_DATA) return;
   const ld = {
     "@context": "https://schema.org",
     "@type": "Store",

@@ -496,3 +496,39 @@ body.is-locked { overflow: hidden; }
   .sp-none { display: none; }
   .btn { min-width: 0; width: 100%; }
 }
+
+/* =========================================================
+   制作見本の表記
+   ========================================================= */
+:root { --bar-h: 38px; }
+.nb { display: inline-block; }
+.sample-bar {
+  position: relative; z-index: 52; height: var(--bar-h);
+  display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 0 .8em;
+  padding: 0 1rem; background: var(--sumi); color: var(--kinari);
+  font-size: .78rem; letter-spacing: .08em; line-height: 1.5; text-align: center;
+}
+.sample-bar strong, .sample-badge strong, .sample strong {
+  font-weight: 500; font-size: .72rem; letter-spacing: .12em; padding: .1em .7em; margin-right: .2em;
+  background: var(--gold-2); color: var(--sumi); border-radius: 999px;
+}
+.header { top: var(--bar-h); transition: background .6s var(--ease), color .6s var(--ease), box-shadow .6s; }
+.header.menu-open { top: 0 !important; }
+.hero { height: calc(100vh - var(--bar-h)); height: calc(100svh - var(--bar-h)); }
+.sample-badge {
+  position: fixed; left: 14px; bottom: 14px; z-index: 45;
+  display: flex; align-items: center; gap: .4em;
+  padding: 7px 16px 7px 9px; border-radius: 999px;
+  background: rgba(43, 41, 38, .9); color: var(--kinari); font-size: .75rem; letter-spacing: .08em;
+  pointer-events: none;
+}
+.notice { margin-top: 1.4rem; padding: .9rem 1.2rem; background: rgba(255, 255, 255, .55); border: 1px solid var(--line); font-size: .82rem; text-align: center; line-height: 1.9; }
+.form-note { font-size: .82rem; color: var(--muted); text-align: center; }
+.form-note--done { color: var(--matcha); font-size: .9rem; }
+.sample { width: min(1180px, 100% - 3rem); margin: 3.5rem auto 0; padding-top: 2.2rem; border-top: 1px solid rgba(244, 239, 228, .15); text-align: center; font-size: .8rem; line-height: 2; color: rgba(244, 239, 228, .8); }
+@media (max-width: 767px) {
+  :root { --bar-h: 52px; }
+  .sample-bar { font-size: .72rem; }
+  .sample-badge { font-size: .68rem; left: 10px; bottom: 10px; }
+}
+.footer { padding-bottom: 4.5rem; }
